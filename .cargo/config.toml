@@ -1,0 +1,9 @@
+[build]
+target = "x86_64-unknown-linux-musl"
+
+[target.x86_64-unknown-linux-musl]
+# 不指定特定的链接器，让Rust尝试使用默认设置
+rustflags = [
+    "-C", "opt-level=3",
+    "-C", "strip=debuginfo",
+]
